@@ -1,0 +1,18 @@
+body {
+  font-family: 'Arial', sans-serif;
+}
+
+/* Hero section */
+.hero {
+  background: url("https://images.unsplash.com/photo-1605902711622-cfb43c4437b5") center/cover no-repeat;
+  height: 90vh;
+}
+
+.hero h1, .hero p {
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+.card img {
+  object-fit: cover;
+  height: 200px;
+}
