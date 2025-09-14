@@ -45,4 +45,14 @@ body {
   height: auto;
   object-fit: contain;
 }
+.carousel-item img {
+  height: 20%;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px;
+  border-radius: 8px;
+}
 
